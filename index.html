@@ -7,17 +7,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="header"><img src="icons/santa-claus-svgrepo-com.svg"><a href="index.html">NORTH POLE DELIVERY SERVICE</a><img src="icons/circle-user-svgrepo-com.svg"></div>
+    <div id="header"><img onclick="window.location.href='index.html'" src="icons/santa-claus-svgrepo-com.svg"><a href="index.html" id="headertext">NORTH POLE DELIVERY SERVICE</a><img src="icons/circle-user-svgrepo-com.svg"></div>
     <div id="menu">
         <button onclick="window.location.href='order.html'"><img src="icons/mail-svgrepo-com.svg"><br>Skriv brev til Julenissen</button>
-        <button><img src="icons/gift-svgrepo-com.svg"></img><br>Spor gaven din</button>
+        <button onclick="window.location.href='spor.html'"><img src="icons/gift-svgrepo-com.svg"></img><br>Spor gaven din</button>
     </div>
     <div id="helpmenu">
-        <h2>Problemer med forsendelsen?</h2> Kontakt alvenes servicesenter her:
+        <h2>Problemer med forsendelsen?</h2>
+        <div class="contact">Kontakt alvenes servicesenter her:</div>
         <br>
-        +47 922 84 688
+        <div class="contact"><img src="icons/phone-svgrepo-com.svg">+47 922 84 688</div>
         <br>
-        kundeservice@nordpolen.no
+        <div class="contact"><img src="icons/email-svgrepo-com.svg">kundeservice@nordpolen.no</div>
     </div>
 </body>
 </html> 
