@@ -8,15 +8,18 @@
 </head>
 <body>
         <div id="header"><img onclick="window.location.href='index.html'" src="icons/santa-claus-svgrepo-com.svg"><div id="headertext"><a href="index.html">NORTH POLE DELIVERY SERVICE</a></div><img src="icons/circle-user-svgrepo-com.svg"></div>
-        <div id="letter">
+
+        <div ></div>
+        <div class="letter">
             <div id="pinfo">
-                <input placeholder="Navn...">
-                <input placeholder="Alder">
+                <input id="navn" placeholder="Navn">
+                <input id="adr" placeholder="Adresse">
             </div>
-        <textarea placeholder="Brev.."></textarea>
-        <br>
-        <button id="sendbutton" onclick="send()">Send!</button>
-    </div>
+            <textarea id="brev" placeholder="Brev.."></textarea>
+            <br>
+            <div class="sendcontainer" onclick="send()"><button>Send!</button></div>
+        </div>
+
     <script src="script.js"></script>
 </body>
 </html>
