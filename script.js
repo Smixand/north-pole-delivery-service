@@ -4,22 +4,39 @@ const name = document.getElementById("navn")
 const adr = document.getElementById("adr")
 const brev = document.getElementById("brev")
 const tracknuminput = document.getElementById("packnum")
+const packageinfo = document.getElementById("packageinfo")
+const trackname = document.getElementById("trackname")
+const trackadr = document.getElementById("trackadr")
+const tracknum = document.getElementById("tracknum")
 
-const giftTest={
-    tracknum: 270109,
-    namedel: "Smiksa",
-    adrdel: "zmaj jovina 1"
-}
+let orders = JSON.parse(localStorage.getItem("orders")) || [];
 
 function send(){
     if(name.value.trim() && adr.value.trim() && brev.value.trim( )) {
         let sporingkode = Math.floor(Math.random() * (maxFloored - minCeiled) + minCeiled);
         alert("Ditt brev har blitt registrert, pakkens nummer er "+sporingkode);
+        let order = {
+            tracknum: sporingkode,
+            namedel: name.value.trim(),
+            adrdel: adr.value.trim(),
+        };
+        orders.push(order);
+        localStorage.setItem("orders", JSON.stringify(orders));
     }
     else{
         alert("Fyll ut alle inputene")
 }}
 
 function track(){
-    alert("Ingenting er skrevet i inputen")  
+    let len = orders.length;
+    for (let n = 0; n < len; n++ )
+        if (orders[n].tracknum==tracknuminput.value.trim()){
+            console.log("TEST");
+            packageinfo.style.display = "block";
+            trackname.innerText = orders[n].namedel;
+            trackadr.innerText = orders[n].adrdel;
+            tracknum.innerText = orders[n].tracknum;
+            return;
+        } 
+    
 }
