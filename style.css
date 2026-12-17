@@ -21,6 +21,11 @@ html,body{
     font-size: xx-large;
 }   
 
+.vl {
+  border-left: 2px solid rgb(0, 0, 0);
+  height: 20px;
+}
+
 #header img {
     width: 40px;
     height: 40px;
@@ -173,7 +178,7 @@ h2{
     display: none;
     background-color: white;
     width: 25%;
-    height: 40%;
+    height: 50%;
     color:black;
 }
 
@@ -184,8 +189,55 @@ h2{
 #packageinfocontainer{
     margin-top: 3%;
     display: flex;
-    height: 80%;
+    height: 70%;
     justify-content: center;
+}
+
+.finished{
+    color:rgb(0, 119, 255)
+}
+
+.unfinished{
+    color:rgb(110, 110, 110)
+}
+
+ul{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.regcontainer{
+    display: flex;
+    width: 30%;
+}
+
+.reginput{
+    width: 50%;
+}
+
+#register{
+    margin-top:2%;
+    margin-left:40%;
+}
+
+.regsendcontainer{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.regsendcontainer button{
+    background-color: red;
+    color:white;
+    font-size: larger;
+}
+
+.reglongcontainer{
+    width: 30%;
+    display: flex;
+}
+
+.reginputlong{
+    width: 100%;
 }
 
 @media (max-width: 600px){
@@ -200,6 +252,7 @@ h2{
 
     #packageinfo{
         width: 50%;
+        height:50%;
     }
 
     #header{
@@ -236,6 +289,22 @@ h2{
     textarea{
         width: 80%;
         margin-left: 10%;
+    }
+
+    .regcontainer{
+        width: 50%;
+    }
+
+    .reglongcontainer{
+        width: 50%;
+    }
+
+    #register{
+        margin-left:35%;
+    }
+
+    .regsendcontainer button{
+        margin-left: 70%;
     }
 }
 
