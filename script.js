@@ -8,6 +8,15 @@ const packageinfo = document.getElementById("packageinfo")
 const trackname = document.getElementById("trackname")
 const trackadr = document.getElementById("trackadr")
 const tracknum = document.getElementById("tracknum")
+const when1 = document.getElementById("when")
+
+let now = new Date()
+
+let date = now.toLocaleDateString("no-NO");
+let time = now.toLocaleTimeString("no-NO", {
+    hour: "2-digit",
+    minute: "2-digit"
+});
 
 let orders = JSON.parse(localStorage.getItem("orders")) || [];
 
@@ -39,6 +48,7 @@ function track(){
             trackname.innerText = orders[n].namedel;
             trackadr.innerText = orders[n].adrdel;
             tracknum.innerText = orders[n].tracknum;
+            when1.innerText = date + " " + time
             return;
         } 
     
