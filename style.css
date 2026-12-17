@@ -184,6 +184,7 @@ h2{
 
 #packageinfo p{
     font-family:Arial, Helvetica, sans-serif;
+
 }
 
 #packageinfocontainer{
@@ -229,6 +230,7 @@ ul{
     background-color: red;
     color:white;
     font-size: larger;
+    margin-top:2%;
 }
 
 .reglongcontainer{

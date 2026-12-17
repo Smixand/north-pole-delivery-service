@@ -22,6 +22,9 @@ function send(){
         };
         orders.push(order);
         localStorage.setItem("orders", JSON.stringify(orders));
+        name.value = ""
+        adr.value = ""
+        brev.value = ""
     }
     else{
         alert("Fyll ut alle inputene")
